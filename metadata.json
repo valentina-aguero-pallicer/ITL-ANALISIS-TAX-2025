@@ -1,0 +1,5 @@
+{
+  "name": "TaxAnalytics ITL 2025",
+  "description": "Dashboard financiero para el análisis de Ventas Netas, Saldos de IVA, Ingresos Brutos (IIBB) y posiciones fiscales del periodo 2025.",
+  "requestFramePermissions": []
+}
